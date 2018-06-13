@@ -1,5 +1,3 @@
-
-
 # DIO_BNC 8 channel isolated digital input/output EEM
 
 Extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
@@ -17,5 +15,5 @@ Extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
 - IO direction switched in groups of 4 channels
 - Panel width: 8HP
 
-[![DIO BNC v1.2 top](images/DIO_BNC_v1.2_top_small.jpg)](images/DIO_BNC_v1.2_top_small.jpg)
+[![DIO BNC v1.2 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/DIO_BNC_v1.2_top_small.jpg)](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/DIO_BNC_v1.2_top_small.jpg)
 
