@@ -1,6 +1,4 @@
-# DIO_BNC 8 channel isolated digital input/output EEM
-
-Extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
+DIO_BNC is an extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
 
 - Occupies one EEM port
 - Two banks of four channels each
