@@ -1,5 +1,7 @@
 DIO_BNC is an extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
 
+Design files (schematics, PCB layouts, BOMs) can be found at [DIO_BNC/Releases](https://github.com/sinara-hw/DIO_BNC/releases).
+
 - Occupies one EEM port
 - Two banks of four channels each
 - Each bank with individual ground isolation
