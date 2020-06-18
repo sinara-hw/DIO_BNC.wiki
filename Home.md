@@ -1,4 +1,4 @@
-# DIO_BNC
+# DIO BNC
 
 DIO_BNC is an extension module (EEM) supplying 8 digital IOs via front-panel BNCs.
 
