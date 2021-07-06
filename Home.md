@@ -21,3 +21,6 @@ Design files (schematics, PCB layouts, BOMs) can be found at [DIO_BNC/Releases](
 
 [![DIO BNC v1.2 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/DIO_BNC_v1.2_top_small.jpg)](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/DIO_BNC_v1.2_top_small.jpg)
 
+## MCX connector option
+
+If MCX connectors are preferred over BNC then the [MCX_BNC_adapter](https://github.com/sinara-hw/MCX_BNC_adapter/wiki) adaptor can be used.  This can be installed during manufacture or the conversion can be done by the user.  The MCX connectors allow use of a 4HP panel instead of the 8HP required for BNCs.
