@@ -16,6 +16,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [DIO_BNC/Releases](
 - Short circuit tolerance: infinite
 - Minimum pulse width: 3ns
 - Max 150 MHz toggle rate with 50% duty cycle
+- input range: -0.5V...5.5V
+- output range: according to SN74BCT25245DW datasheet
 - IO direction switched in groups of 4 channels
 - Panel width: 8HP
 
